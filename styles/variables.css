@@ -2,3 +2,50 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+
+:root {
+  --bg-image: url(../images/cover-image-dark.png);
+  --bg-color: #000028;
+
+  --header-min-height: 668px;
+  --header-height: 100vh;
+
+  --rec-display: flex;
+
+  --main-font: 'IBM Plex Mono';
+  --accent-color: #FF0070;
+  --title-color: #DB00ff;
+  --subtitle-color: #000028;
+  --decor-color: #FF0070;
+  --text-color: #F1B2CE;
+
+  --button-hover-color: #FF007066;
+  --page-padding: 10px;
+
+  --footer-height: 100vh;
+  --footer-min-height: 668px;
+  --logo-font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+
+  --content-padding-block: 40px;
+  --section-gap: 50px;
+  --gallery-gap: 10px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --page-padding: 20px;
+    --header-min-height: 1024px;
+    --footer-min-height: 1024px;
+    --logo-font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
+    --content-padding-block: 60px;
+    --section-gap: 80px;
+    --gallery-gap: 20px;
+  }
+}
+
+@media (width >= 1024px) {
+  :root {
+    --header-min-height: 768px;
+    --footer-min-height: 768px;
+  }
+}
